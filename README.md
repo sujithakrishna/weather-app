@@ -93,7 +93,9 @@ API Documentation: https://openweathermap.org/current
 
 ## 📸 Screenshots
 
-Add your application screenshots here.
+<img width="625" height="741" alt="image" src="https://github.com/user-attachments/assets/4e9fa036-af4d-4434-8c32-dc86d38c9514" />
+
+<img width="641" height="758" alt="image" src="https://github.com/user-attachments/assets/bc83519e-b67a-4d6c-bf46-612cd4609136" />
 
 ## 🎯 Learning Outcomes
 
@@ -109,7 +111,7 @@ Through this project, I gained practical experience in:
 
 ## 👩‍💻 Author
 
-**Sujitha Krishna**
+**Sujitha V K**
 
 GitHub: https://github.com/sujithakrishna
 
