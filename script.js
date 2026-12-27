@@ -1,4 +1,4 @@
-const apiKey = "Your_api_key";
+const apiKey = "604536dc40f347c2b36495e7a7a6eb28";
 
 const apiUrl = "https://api.openweathermap.org/data/2.5/weather?units=metric&q=";
 
